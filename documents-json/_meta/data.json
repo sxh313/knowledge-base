@@ -1166,6 +1166,195 @@
       "deletedAt": 1788683397438
     },
     {
+      "id": "6960d4fd-9ad9-4ab6-8a30-80a7c6212c07",
+      "model": "deepseek-v4-flash",
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "从你的笔记出发，问一个问题，或把今天的学习整理成下一步。"
+        },
+        {
+          "role": "user",
+          "content": "把我的笔记整理成复习提纲"
+        },
+        {
+          "role": "assistant",
+          "content": "# 复习提纲\n\n以下根据知识库中三段摘录整理。资料只覆盖三个主题，提纲按“主题—核心结论—关键要点—自测问题”组织；资料未覆盖的部分不擅自补全。\n\n## 一、OpenAI Agents SDK 基础用法\n\n**核心结论**：用 `@function_tool` 把普通 Python 函数注册为工具，用 `Agent` 声明角色、指令、模型和工具，再用 `Runner` 执行并取 `final_output` [1]。\n\n**关键要点**\n\n- 工具定义：装饰器 `@function_tool` 加函数本身，函数 docstring 作为工具说明，返回值是给模型的字符串结果 [1]。\n- 工具可带默认参数，例如 `save_notes(content, filename=\"notes.txt\")`，内部用追加写文件并返回确认信息 [1]。\n- Agent 配置四要素：`name`、`instructions`（分步骤的行为约束）、`model`（示例为 `gpt-4o`）、`tools`（工具列表）[1]。\n- 执行方式：`Runner.run_sync(agent, 用户输入)`，结果从 `result.final_output` 读取 [1]。\n- 示例流程体现了“搜索 → 整理 → 保存 → 总结”的多步任务编排 [1]。\n\n**自测问题**\n\n1. `@function_tool` 装饰的函数，其 docstring 在运行时起什么作用？\n2. 示例中 `instructions` 为什么要写成编号步骤，而不是一句话描述？\n3. `run_sync` 与异步运行方式的差别是什么？（资料未涉及，需自查）\n\n## 二、CLI、Skill 与 sub-agent 的职责划分\n\n**核心结论**：按“控制面 / 知识规范 / 推理执行单元”划边界，而不是按“命令、提示词、多个模型”贴标签 [2]。\n\n**默认决策原则**\n\n- 固定步骤、强约束、需要凭证或会产生副作用的流程 → 放在 CLI / Host [2]。\n- 可复用的方法论 → 写进 Skill [2]。\n- 仅当子任务能独立验收、确实受益于上下文隔离或并行、且值得额外成本时 → 才启动 sub-agent [2]。\n- 即使由 Skill 发起 sub-agent，CLI / Host 仍须保留权限校验、预算、超时、审计和最终提交权 [2]。\n\n**CLI 直调 LLM 与 Skill 拉起 sub-agent 的差异**\n\n| 维度 | CLI 直调 | Skill 拉起 sub-agent |\n|---|---|---|\n| 成本 | 少一次规划和上下文复制，token、延迟、重试成本更低 | 并行可缩短实际耗时，但增加提示词复制、协调、汇总与冲突处理成本 |\n| 可观测性 | — | 必须传播 `trace_id`、`task_id` 和父子关系，并记录委派理由、上下文版本、工具调用与合并结果 |\n\n（表格中“可观测性”一行仅对 sub-agent 侧有明确要求，CLI 侧资料未展开 [2]。）\n\n**自测问题**\n\n1. 为什么门禁类任务通常偏向 CLI 直调，而开放式评审才可能值得委派给 sub-agent？\n2. 委派给 sub-agent 时，必须记录哪几类信息？\n\n## 三、时间序列：ML 筛特征 + 规则建模\n\n**核心结论**：用树模型筛出关键因子，再把因子整理成规则上线，兼顾 ML 的筛选能力与规则系统的稳定、可解释 [3]。\n\n**五类特征**\n\n- 统计特征：均值、方差、最大最小值 [3]\n- 趋势特征：移动平均、环比 [3]\n- 波动特征：标准差、变异系数 [3]\n- 周期特征：傅里叶分量、周期自相关 [3]\n- 滞后特征：lag 值、rolling lag [3]\n\n**建模路径**：XGBoost / LightGBM / 随机森林训练 → 输出关键因子 → 整理成多条规则做线上解释 [3]。\n\n**自测问题**\n\n1. 为什么线上跑规则、因子由 ML 选，比纯模型上线更符合可解释性要求？\n2. 五类特征中，哪几类对周期性业务最关键？如何验证？\n\n## 复习优先级建议\n\n| 优先级 | 主题 | 理由 |\n|---|---|---|\n| 高 | CLI / Skill / sub-agent 职责划分 | 有明确决策原则和成本、可观测性对比，易考易答 [2] |\n| 高 | 时间序列特征工程 | 五类特征清单可直接背诵复用 [3] |\n| 中 | Agents SDK 代码骨架 | 偏实操，记住四要素与工具装饰器即可 [1] |\n\n需要我把某一部分扩展成问答卡片，或补一份代码默写练习吗？",
+          "citations": [
+            {
+              "source": "zero2agent",
+              "sourceId": "zero2agent:learn-sdk-frameworks/01-openai-agents-sdk/index.md",
+              "chunkId": "zero2agent:learn-sdk-frameworks/01-openai-agents-sdk/index.md:4594",
+              "offset": {
+                "start": 4594,
+                "end": 5301
+              },
+              "knowledgeDocId": "zero2agent:learn-sdk-frameworks/01-openai-agents-sdk/index.md",
+              "title": "OpenAI Agents SDK：Agent、Tool、Handoff",
+              "heading": "完整示例：研究助手",
+              "headingPath": [
+                "运行",
+                "完整示例：研究助手"
+              ],
+              "unitType": "section",
+              "content": "```python\nfrom agents import Agent, Runner, function_tool\n\n@function_tool\ndef search_web(query: str) -> str:\n    \"\"\"搜索网络，返回相关结果摘要\"\"\"\n    # 实际项目接入真实搜索 API\n    return f\"关于 '{query}' 的搜索结果：这是一些相关信息...\"\n\n@function_tool\ndef save_notes(content: str, filename: str = \"notes.txt\") -> str:\n    \"\"\"保存研究笔记到文件\"\"\"\n    with open(filename, \"a\", encoding=\"utf-8\") as f:\n        f.write(content + \"\\n---\\n\")\n    return f\"已保存到 {filename}\"\n\nresearcher = Agent(\n    name=\"研究员\",\n    instructions=\"\"\"你是一个研究助手。步骤：\n1. 搜索用户要求的主题\n2. 整理关键信息\n3. 保存到笔记文件\n4. 给出简洁总结\"\"\",\n    model=\"gpt-4o\",\n    tools=[search_web, save_notes],\n)\n\nresult = Runner.run_sync(researcher, \"研究一下 LangGraph 和 OpenAI Agents SDK 的区别\")\nprint(result.final_output)\n```",
+              "score": 1,
+              "path": "learn-sdk-frameworks/01-openai-agents-sdk/index.md",
+              "module": "learn-sdk-frameworks",
+              "sourceUrl": "https://onefly.top/zero2Agent/learn-sdk-frameworks/01-openai-agents-sdk/",
+              "localPath": "/zero2agent/learn-sdk-frameworks/01-openai-agents-sdk/index.md",
+              "sourceAnchor": "完整示例研究助手",
+              "localUrl": "/source/zero2agent?chunkId=zero2agent%3Alearn-sdk-frameworks%2F01-openai-agents-sdk%2Findex.md%3A4594",
+              "confidence": 0.99
+            },
+            {
+              "source": "zero2agent",
+              "sourceId": "zero2agent:learn-agent-interview/02-tool-management/index.md",
+              "chunkId": "zero2agent:learn-agent-interview/02-tool-management/index.md:41117",
+              "offset": {
+                "start": 41117,
+                "end": 41564
+              },
+              "knowledgeDocId": "zero2agent:learn-agent-interview/02-tool-management/index.md",
+              "title": "工具管理：参数校验、工具路由与百级工具库",
+              "heading": "Q：CLI、Skill 和 sub-agent 应该如何划分职责？CLI 直接调用 LLM 与 Skill 拉起 sub-agent 有什么差异？",
+              "headingPath": [
+                "任务 2：删除行数最短的 py 文件",
+                "Q：CLI、Skill 和 sub-agent 应该如何划分职责？CLI 直接调用 LLM 与 Skill 拉起 sub-agent 有什么差异？"
+              ],
+              "question": "CLI、Skill 和 sub-agent 应该如何划分职责？CLI 直接调用 LLM 与 Skill 拉起 sub-agent 有什么差异？",
+              "unitType": "qa",
+              "content": "用、退出码和产物 | 必须传播 `trace_id`、`task_id` 和父子关系，并记录委派理由、上下文版本、工具调用与合并结果 |\n| 成本 | 少一次规划和上下文复制，token、延迟与失败重试成本更低 | 并行可以缩短墙钟时间，但会增加提示词复制、协调、汇总和冲突处理成本 |\n\n我的默认决策是：**固定步骤、强约束、需要凭证或会产生副作用的流程放在 CLI / Host；可复用的方法论写进 Skill；只有子任务能独立验收、确实受益于上下文隔离或并行、且值得额外成本时才启动 sub-agent。** 即使由 Skill 发起 sub-agent，也要让 CLI / Host 保留权限校验、预算、超时、审计和最终提交权。\n\n**差距在哪**：新手按“命令、提示词、多个模型”给组件贴标签。高手按控制面、知识规范和推理执行单元划边界，并能从确定性、稳定性、安全、可观测性和成本解释为什么门禁类任务通常偏向 CLI 直调，而开放式评审才可能值得委派给 sub-agent。\n\n---",
+              "score": 0.6666666666666666,
+              "path": "learn-agent-interview/02-tool-management/index.md",
+              "module": "learn-agent-interview",
+              "sourceUrl": "https://onefly.top/zero2Agent/learn-agent-interview/02-tool-management/",
+              "localPath": "/zero2agent/learn-agent-interview/02-tool-management/index.md",
+              "sourceAnchor": "qcliskill-和-sub-agent-应该如何划分职责cli-直接调用-llm-与-skill-拉起-sub-agent-有什么差异",
+              "localUrl": "/source/zero2agent?chunkId=zero2agent%3Alearn-agent-interview%2F02-tool-management%2Findex.md%3A41117",
+              "confidence": 0.6666666666666666
+            },
+            {
+              "source": "zero2agent",
+              "sourceId": "zero2agent:learn-agent-interview/10-training-and-data/index.md",
+              "chunkId": "zero2agent:learn-agent-interview/10-training-and-data/index.md:8583",
+              "offset": {
+                "start": 8583,
+                "end": 8975
+              },
+              "knowledgeDocId": "zero2agent:learn-agent-interview/10-training-and-data/index.md",
+              "title": "训练、数据与模型优化：从数据清洗到 LoRA",
+              "heading": "Q：给定时间序列，如何用 ML 筛选特征，再基于规则建模？",
+              "headingPath": [
+                "训练、数据与模型优化：从数据清洗到 LoRA",
+                "微调与对齐训练",
+                "Q：给定时间序列，如何用 ML 筛选特征，再基于规则建模？"
+              ],
+              "question": "给定时间序列，如何用 ML 筛选特征，再基于规则建模？",
+              "unitType": "qa",
+              "content": "> 来源：阿里 AI Agent 开发一面\n\n**新手答**：“提取特征，训练模型，看 feature importance。”\n\n**高手答**：\n\n先把原始序列变成可学习的特征：\n\n```text\n统计特征：均值、方差、最大最小值\n趋势特征：移动平均、环比\n波动特征：标准差、变异系数\n周期特征：傅里叶分量、周期自相关\n滞后特征：lag 值、rolling lag\n```\n\n然后用 XGBoost / LightGBM / 随机森林训练，输出的关键因子整理成多条规则做线上解释。\n\n好处是**既保留了 ML 筛特征的能力，也兼顾了规则系统的稳定和可解释**——线上跑的是规则，但因子是 ML 选出来的。\n\n**差距在哪**：新手只说了思路没说具体特征。高手列出了五类特征且说清了 ML 和规则如何衔接。面试官考的是你能不能把 ML 和规则系统结合起来满足可解释性要求。\n\n---",
+              "score": 0.6666666666666666,
+              "path": "learn-agent-interview/10-training-and-data/index.md",
+              "module": "learn-agent-interview",
+              "sourceUrl": "https://onefly.top/zero2Agent/learn-agent-interview/10-training-and-data/",
+              "localPath": "/zero2agent/learn-agent-interview/10-training-and-data/index.md",
+              "sourceAnchor": "q给定时间序列如何用-ml-筛选特征再基于规则建模",
+              "localUrl": "/source/zero2agent?chunkId=zero2agent%3Alearn-agent-interview%2F10-training-and-data%2Findex.md%3A8583",
+              "confidence": 0.6666666666666666
+            }
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "source": "zero2agent",
+          "sourceId": "zero2agent:learn-sdk-frameworks/01-openai-agents-sdk/index.md",
+          "chunkId": "zero2agent:learn-sdk-frameworks/01-openai-agents-sdk/index.md:4594",
+          "offset": {
+            "start": 4594,
+            "end": 5301
+          },
+          "knowledgeDocId": "zero2agent:learn-sdk-frameworks/01-openai-agents-sdk/index.md",
+          "title": "OpenAI Agents SDK：Agent、Tool、Handoff",
+          "heading": "完整示例：研究助手",
+          "headingPath": [
+            "运行",
+            "完整示例：研究助手"
+          ],
+          "unitType": "section",
+          "content": "```python\nfrom agents import Agent, Runner, function_tool\n\n@function_tool\ndef search_web(query: str) -> str:\n    \"\"\"搜索网络，返回相关结果摘要\"\"\"\n    # 实际项目接入真实搜索 API\n    return f\"关于 '{query}' 的搜索结果：这是一些相关信息...\"\n\n@function_tool\ndef save_notes(content: str, filename: str = \"notes.txt\") -> str:\n    \"\"\"保存研究笔记到文件\"\"\"\n    with open(filename, \"a\", encoding=\"utf-8\") as f:\n        f.write(content + \"\\n---\\n\")\n    return f\"已保存到 {filename}\"\n\nresearcher = Agent(\n    name=\"研究员\",\n    instructions=\"\"\"你是一个研究助手。步骤：\n1. 搜索用户要求的主题\n2. 整理关键信息\n3. 保存到笔记文件\n4. 给出简洁总结\"\"\",\n    model=\"gpt-4o\",\n    tools=[search_web, save_notes],\n)\n\nresult = Runner.run_sync(researcher, \"研究一下 LangGraph 和 OpenAI Agents SDK 的区别\")\nprint(result.final_output)\n```",
+          "score": 1,
+          "path": "learn-sdk-frameworks/01-openai-agents-sdk/index.md",
+          "module": "learn-sdk-frameworks",
+          "sourceUrl": "https://onefly.top/zero2Agent/learn-sdk-frameworks/01-openai-agents-sdk/",
+          "localPath": "/zero2agent/learn-sdk-frameworks/01-openai-agents-sdk/index.md",
+          "sourceAnchor": "完整示例研究助手",
+          "localUrl": "/source/zero2agent?chunkId=zero2agent%3Alearn-sdk-frameworks%2F01-openai-agents-sdk%2Findex.md%3A4594",
+          "confidence": 0.99
+        },
+        {
+          "source": "zero2agent",
+          "sourceId": "zero2agent:learn-agent-interview/02-tool-management/index.md",
+          "chunkId": "zero2agent:learn-agent-interview/02-tool-management/index.md:41117",
+          "offset": {
+            "start": 41117,
+            "end": 41564
+          },
+          "knowledgeDocId": "zero2agent:learn-agent-interview/02-tool-management/index.md",
+          "title": "工具管理：参数校验、工具路由与百级工具库",
+          "heading": "Q：CLI、Skill 和 sub-agent 应该如何划分职责？CLI 直接调用 LLM 与 Skill 拉起 sub-agent 有什么差异？",
+          "headingPath": [
+            "任务 2：删除行数最短的 py 文件",
+            "Q：CLI、Skill 和 sub-agent 应该如何划分职责？CLI 直接调用 LLM 与 Skill 拉起 sub-agent 有什么差异？"
+          ],
+          "question": "CLI、Skill 和 sub-agent 应该如何划分职责？CLI 直接调用 LLM 与 Skill 拉起 sub-agent 有什么差异？",
+          "unitType": "qa",
+          "content": "用、退出码和产物 | 必须传播 `trace_id`、`task_id` 和父子关系，并记录委派理由、上下文版本、工具调用与合并结果 |\n| 成本 | 少一次规划和上下文复制，token、延迟与失败重试成本更低 | 并行可以缩短墙钟时间，但会增加提示词复制、协调、汇总和冲突处理成本 |\n\n我的默认决策是：**固定步骤、强约束、需要凭证或会产生副作用的流程放在 CLI / Host；可复用的方法论写进 Skill；只有子任务能独立验收、确实受益于上下文隔离或并行、且值得额外成本时才启动 sub-agent。** 即使由 Skill 发起 sub-agent，也要让 CLI / Host 保留权限校验、预算、超时、审计和最终提交权。\n\n**差距在哪**：新手按“命令、提示词、多个模型”给组件贴标签。高手按控制面、知识规范和推理执行单元划边界，并能从确定性、稳定性、安全、可观测性和成本解释为什么门禁类任务通常偏向 CLI 直调，而开放式评审才可能值得委派给 sub-agent。\n\n---",
+          "score": 0.6666666666666666,
+          "path": "learn-agent-interview/02-tool-management/index.md",
+          "module": "learn-agent-interview",
+          "sourceUrl": "https://onefly.top/zero2Agent/learn-agent-interview/02-tool-management/",
+          "localPath": "/zero2agent/learn-agent-interview/02-tool-management/index.md",
+          "sourceAnchor": "qcliskill-和-sub-agent-应该如何划分职责cli-直接调用-llm-与-skill-拉起-sub-agent-有什么差异",
+          "localUrl": "/source/zero2agent?chunkId=zero2agent%3Alearn-agent-interview%2F02-tool-management%2Findex.md%3A41117",
+          "confidence": 0.6666666666666666
+        },
+        {
+          "source": "zero2agent",
+          "sourceId": "zero2agent:learn-agent-interview/10-training-and-data/index.md",
+          "chunkId": "zero2agent:learn-agent-interview/10-training-and-data/index.md:8583",
+          "offset": {
+            "start": 8583,
+            "end": 8975
+          },
+          "knowledgeDocId": "zero2agent:learn-agent-interview/10-training-and-data/index.md",
+          "title": "训练、数据与模型优化：从数据清洗到 LoRA",
+          "heading": "Q：给定时间序列，如何用 ML 筛选特征，再基于规则建模？",
+          "headingPath": [
+            "训练、数据与模型优化：从数据清洗到 LoRA",
+            "微调与对齐训练",
+            "Q：给定时间序列，如何用 ML 筛选特征，再基于规则建模？"
+          ],
+          "question": "给定时间序列，如何用 ML 筛选特征，再基于规则建模？",
+          "unitType": "qa",
+          "content": "> 来源：阿里 AI Agent 开发一面\n\n**新手答**：“提取特征，训练模型，看 feature importance。”\n\n**高手答**：\n\n先把原始序列变成可学习的特征：\n\n```text\n统计特征：均值、方差、最大最小值\n趋势特征：移动平均、环比\n波动特征：标准差、变异系数\n周期特征：傅里叶分量、周期自相关\n滞后特征：lag 值、rolling lag\n```\n\n然后用 XGBoost / LightGBM / 随机森林训练，输出的关键因子整理成多条规则做线上解释。\n\n好处是**既保留了 ML 筛特征的能力，也兼顾了规则系统的稳定和可解释**——线上跑的是规则，但因子是 ML 选出来的。\n\n**差距在哪**：新手只说了思路没说具体特征。高手列出了五类特征且说清了 ML 和规则如何衔接。面试官考的是你能不能把 ML 和规则系统结合起来满足可解释性要求。\n\n---",
+          "score": 0.6666666666666666,
+          "path": "learn-agent-interview/10-training-and-data/index.md",
+          "module": "learn-agent-interview",
+          "sourceUrl": "https://onefly.top/zero2Agent/learn-agent-interview/10-training-and-data/",
+          "localPath": "/zero2agent/learn-agent-interview/10-training-and-data/index.md",
+          "sourceAnchor": "q给定时间序列如何用-ml-筛选特征再基于规则建模",
+          "localUrl": "/source/zero2agent?chunkId=zero2agent%3Alearn-agent-interview%2F10-training-and-data%2Findex.md%3A8583",
+          "confidence": 0.6666666666666666
+        }
+      ],
+      "tokensInput": 0,
+      "tokensOutput": 0,
+      "costUsd": 0,
+      "createdAt": 1794360798414,
+      "updatedAt": 1794360798414
+    },
+    {
       "id": "6c7defbb-a5cf-4f5b-a899-860265dfaa79",
       "model": "auto",
       "messages": [
