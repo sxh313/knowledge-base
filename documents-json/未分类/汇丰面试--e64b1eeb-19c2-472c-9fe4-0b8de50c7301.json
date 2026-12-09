@@ -4,7 +4,7 @@
   "journal": {
     "id": "e64b1eeb-19c2-472c-9fe4-0b8de50c7301",
     "title": "汇丰面试",
-    "content": "**Good morning, interviewers.**\n**My name is Sun Xianhong. I am a Master's student at Shantou University. I will graduate in 2027.**\n**I am applying for the Engineering position in the Emerging Talent program.**\n\n**During my master's study, I did two internships. I mainly worked on large AI models.**\n**I built an AI Agent platform by myself. I also built a multi-modal RAG system for PCB.**\n**I can do both RAG Agent algorithms and full-stack development. I can build a project from zero to one.**\n\n**Also, I often join open-source projects. I have finished over 40 pull requests.**\n**At school, I am the class monitor. I got scholarships and published two papers. I also won the National Third Prize in the Taidy Cup competition.So I learn very fast.**\n\n**I really like HSBC's financial technology. I hope my AI skills can help your team. Thank you!**",
+    "content": "**Good morning, interviewers.**\n**My name is Sun Xianhong. I am a Master's student at Shantou University. I will graduate in 2027.**\n**I am applying for the Engineering position in the Emerging Talent program.**\n\n**During my master's study, I did two internships. I mainly worked on large AI models.**\n**I built an AI Agent platform by myself. I also built a multi-modal RAG system for PCB.**\n**I can do both RAG Agent algorithms and full-stack development. I can build a project from zero to one.**\n\n**Also, I often join open-source projects. I have finished over 40 pull requests.**\n**At school, I am the class monitor. I got scholarships and published two papers. I also won the National Third Prize in the Taidy Cup competition.So I learn very fast.**\n\n**I really like HSBC's financial technology. I hope my AI skills can help your team. Thank you!**\n\n### **问题一：Why HSBC?**",
     "editorState": {
       "type": "doc",
       "content": [
@@ -149,6 +149,31 @@
           }
         },
         {
+          "type": "heading",
+          "attrs": {
+            "textAlign": null,
+            "level": 3,
+            "collapsed": false
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ],
+              "text": "问题一：Why HSBC?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          }
+        },
+        {
           "type": "paragraph",
           "attrs": {
             "textAlign": null
@@ -156,7 +181,7 @@
         }
       ]
     },
-    "contentPlain": "Good morning, interviewers. My name is Sun Xianhong. I am a Master&#39;s student at Shantou University. I will graduate in 2027. I am applying for the Engineering position in the Emerging Talent program. During my master&#39;s study, I did two internships. I mainly worked on large AI models. I built an AI Agent platform by myself. I also built a multi-modal RAG system for PCB. I can do both RAG Agent algorithms and full-stack development. I can build a project from zero to one. Also, I often join open-source projects. I have finished over 40 pull requests. At school, I am the class monitor. I got scholarships and published two papers. I also won the National Third Prize in the Taidy Cup competition.So I learn very fast. I really like HSBC&#39;s financial technology. I hope my AI skills can help your team. Thank you!",
+    "contentPlain": "Good morning, interviewers. My name is Sun Xianhong. I am a Master&#39;s student at Shantou University. I will graduate in 2027. I am applying for the Engineering position in the Emerging Talent program. During my master&#39;s study, I did two internships. I mainly worked on large AI models. I built an AI Agent platform by myself. I also built a multi-modal RAG system for PCB. I can do both RAG Agent algorithms and full-stack development. I can build a project from zero to one. Also, I often join open-source projects. I have finished over 40 pull requests. At school, I am the class monitor. I got scholarships and published two papers. I also won the National Third Prize in the Taidy Cup competition.So I learn very fast. I really like HSBC&#39;s financial technology. I hope my AI skills can help your team. Thank you! 问题一：Why HSBC?",
     "tags": [],
     "subject": "",
     "sourceType": "manual",
@@ -165,8 +190,8 @@
     "status": "active",
     "properties": {},
     "createdAt": 1796794514434,
-    "updatedAt": 1796794950093,
-    "contentHash": "9545fa43968196d521fca0c8450f0f99bb4bf22e3fcba1e10d3e0c11f5172fda"
+    "updatedAt": 1796795154844,
+    "contentHash": "ccd3883d3a4803fe94c5e65fb284be88b82a1413651496301a271003ff9931a3"
   },
   "notes": [],
   "cards": [],
@@ -177,6 +202,13 @@
       "title": "汇丰面试",
       "content": "**Good morning, interviewers.**  \n**My name is Sun Xianhong. I am a Master's student at Shantou University. I will graduate in 2027.**  \n**I am applying for the Engineering position in the Emerging Talent program.**\n\n**During my master's study, I did two internships. I mainly worked on large AI models.**  \n**I built an AI Agent platform by myself. I also built a multi-modal RAG system for PCB.**  \n**I can do both RAG Agent algorithms and full-stack development. I can build a project from zero to one.**\n\n**Also, I often join open-source projects. I have finished over 40 pull requests.**  \n**At school, I am the class monitor. I got scholarships and published two papers. So I learn very fast.**\n\n**I really like HSBC's financial technology. I hope my AI skills can help your team. Thank you!**",
       "createdAt": 1796794533647
+    },
+    {
+      "id": "fae5a53b-9649-44e5-aac3-76ce8d0a6c1b",
+      "journalId": "e64b1eeb-19c2-472c-9fe4-0b8de50c7301",
+      "title": "汇丰面试",
+      "content": "**Good morning, interviewers.**  \n**My name is Sun Xianhong. I am a Master's student at Shantou University. I will graduate in 2027.**  \n**I am applying for the Engineering position in the Emerging Talent program.**\n\n**During my master's study, I did two internships. I mainly worked on large AI models.**  \n**I built an AI Agent platform by myself. I also built a multi-modal RAG system for PCB.**  \n**I can do both RAG Agent algorithms and full-stack development. I can build a project from zero to one.**\n\n**Also, I often join open-source projects. I have finished over 40 pull requests.**  \n**At school, I am the class monitor. I got scholarships and published two papers. I also won the National Third Prize in the Taidy Cup competition.So I learn very fast.**\n\n**I really like HSBC's financial technology. I hope my AI skills can help your team. Thank you!**\n\n### **问题一：Why HSBC?**",
+      "createdAt": 1796795154906
     },
     {
       "id": "fedd0269-0274-454d-ad98-2855e02ea809",
