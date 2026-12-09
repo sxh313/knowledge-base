@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "exportedAt": 0,
+  "journal": {
+    "id": "e64b1eeb-19c2-472c-9fe4-0b8de50c7301",
+    "title": "汇丰面试",
+    "content": "",
+    "editorState": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          }
+        }
+      ]
+    },
+    "contentPlain": "",
+    "tags": [],
+    "subject": "",
+    "sourceType": "manual",
+    "localOnly": false,
+    "aliases": [],
+    "status": "active",
+    "properties": {},
+    "createdAt": 1796794514434,
+    "updatedAt": 1796794520830,
+    "contentHash": "974d23edf3c33df0de599df198615b99d4fb31f34fd1fd67fef8fc5dbabb81e0"
+  },
+  "notes": [],
+  "cards": [],
+  "journalVersions": [],
+  "attachments": [],
+  "aiConversations": []
+}
