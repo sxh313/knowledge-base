@@ -4,10 +4,150 @@
   "journal": {
     "id": "e64b1eeb-19c2-472c-9fe4-0b8de50c7301",
     "title": "汇丰面试",
-    "content": "",
+    "content": "**Good morning, interviewers.**\n**My name is Sun Xianhong. I am a Master's student at Shantou University. I will graduate in 2027.**\n**I am applying for the Engineering position in the Emerging Talent program.**\n\n**During my master's study, I did two internships. I mainly worked on large AI models.**\n**I built an AI Agent platform by myself. I also built a multi-modal RAG system for PCB.**\n**I can do both RAG Agent algorithms and full-stack development. I can build a project from zero to one.**\n\n**Also, I often join open-source projects. I have finished over 40 pull requests.**\n**At school, I am the class monitor. I got scholarships and published two papers. So I learn very fast.**\n\n**I really like HSBC's financial technology. I hope my AI skills can help your team. Thank you!**",
     "editorState": {
       "type": "doc",
       "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ],
+              "text": "Good morning, interviewers."
+            },
+            {
+              "type": "hardBreak"
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ],
+              "text": "My name is Sun Xianhong. I am a Master's student at Shantou University. I will graduate in 2027."
+            },
+            {
+              "type": "hardBreak"
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ],
+              "text": "I am applying for the Engineering position in the Emerging Talent program."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ],
+              "text": "During my master's study, I did two internships. I mainly worked on large AI models."
+            },
+            {
+              "type": "hardBreak"
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ],
+              "text": "I built an AI Agent platform by myself. I also built a multi-modal RAG system for PCB."
+            },
+            {
+              "type": "hardBreak"
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ],
+              "text": "I can do both RAG Agent algorithms and full-stack development. I can build a project from zero to one."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ],
+              "text": "Also, I often join open-source projects. I have finished over 40 pull requests."
+            },
+            {
+              "type": "hardBreak"
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ],
+              "text": "At school, I am the class monitor. I got scholarships and published two papers. So I learn very fast."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ],
+              "text": "I really like HSBC's financial technology. I hope my AI skills can help your team. Thank you!"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          }
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          }
+        },
         {
           "type": "paragraph",
           "attrs": {
@@ -16,7 +156,7 @@
         }
       ]
     },
-    "contentPlain": "",
+    "contentPlain": "Good morning, interviewers. My name is Sun Xianhong. I am a Master&#39;s student at Shantou University. I will graduate in 2027. I am applying for the Engineering position in the Emerging Talent program. During my master&#39;s study, I did two internships. I mainly worked on large AI models. I built an AI Agent platform by myself. I also built a multi-modal RAG system for PCB. I can do both RAG Agent algorithms and full-stack development. I can build a project from zero to one. Also, I often join open-source projects. I have finished over 40 pull requests. At school, I am the class monitor. I got scholarships and published two papers. So I learn very fast. I really like HSBC&#39;s financial technology. I hope my AI skills can help your team. Thank you!",
     "tags": [],
     "subject": "",
     "sourceType": "manual",
@@ -25,12 +165,20 @@
     "status": "active",
     "properties": {},
     "createdAt": 1796794514434,
-    "updatedAt": 1796794520830,
-    "contentHash": "974d23edf3c33df0de599df198615b99d4fb31f34fd1fd67fef8fc5dbabb81e0"
+    "updatedAt": 1796794536913,
+    "contentHash": "afe72d468b5bad4d07a8c765229cb4b34a17fbec7bceae042df8fc24fd2ebc23"
   },
   "notes": [],
   "cards": [],
-  "journalVersions": [],
+  "journalVersions": [
+    {
+      "id": "0d6a3852-3285-40b0-b401-366d4ecdeadf",
+      "journalId": "e64b1eeb-19c2-472c-9fe4-0b8de50c7301",
+      "title": "汇丰面试",
+      "content": "**Good morning, interviewers.**  \n**My name is Sun Xianhong. I am a Master's student at Shantou University. I will graduate in 2027.**  \n**I am applying for the Engineering position in the Emerging Talent program.**\n\n**During my master's study, I did two internships. I mainly worked on large AI models.**  \n**I built an AI Agent platform by myself. I also built a multi-modal RAG system for PCB.**  \n**I can do both RAG Agent algorithms and full-stack development. I can build a project from zero to one.**\n\n**Also, I often join open-source projects. I have finished over 40 pull requests.**  \n**At school, I am the class monitor. I got scholarships and published two papers. So I learn very fast.**\n\n**I really like HSBC's financial technology. I hope my AI skills can help your team. Thank you!**",
+      "createdAt": 1796794533647
+    }
+  ],
   "attachments": [],
   "aiConversations": []
 }
