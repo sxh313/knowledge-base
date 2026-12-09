@@ -4,7 +4,7 @@
   "journal": {
     "id": "e64b1eeb-19c2-472c-9fe4-0b8de50c7301",
     "title": "汇丰面试",
-    "content": "**Good morning, interviewers.**\n**My name is Sun Xianhong. I am a Master's student at Shantou University. I will graduate in 2027.**\n**I am applying for the Engineering position in the Emerging Talent program.**\n\n**During my master's study, I did two internships. I mainly worked on large AI models.**\n**I built an AI Agent platform by myself. I also built a multi-modal RAG system for PCB.**\n**I can do both RAG Agent algorithms and full-stack development. I can build a project from zero to one.**\n\n**Also, I often join open-source projects. I have finished over 40 pull requests.**\n**At school, I am the class monitor. I got scholarships and published two papers. I also won the National Third Prize in the Taidy Cup competition.So I learn very fast.**\n\n**I really like HSBC's financial technology. I hope my AI skills can help your team. Thank you!**\n\n### **问题一：Why HSBC?**",
+    "content": "**Good morning, interviewers.**\n**My name is Sun Xianhong. I am a Master's student at Shantou University. I will graduate in 2027.**\n**I am applying for the Engineering position in the Emerging Talent program.**\n\n**During my master's study, I did two internships. I mainly worked on large AI models.**\n**I built an AI Agent platform by myself. I also built a multi-modal RAG system for PCB.**\n**I can do both RAG Agent algorithms and full-stack development. I can build a project from zero to one.**\n\n**Also, I often join open-source projects. I have finished over 40 pull requests.**\n**At school, I am the class monitor. I got scholarships and published two papers. I also won the National Third Prize in the Taidy Cup competition.So I learn very fast.**\n\n**I really like HSBC's financial technology. I hope my AI skills can help your team. Thank you!**\n\n### **问题一：Why HSBC?**\n\nI want to join HSBC for three main reasons.\n*(我想加入汇丰有三个主要原因。)*\n\nFirst, HSBC is a top global bank. It has a very big and strong business.\n*(第一，汇丰是全球顶尖的银行。它有着非常庞大且强大的业务。)*\n\nSecond, HSBC cares a lot about technology. You are doing digital transformation. As an AI student, I want to use my AI and RAG skills to solve real banking problems, like smart customer service or risk control.\n*(第二，汇丰非常重视科技。你们正在进行数字化转型。作为一个AI专业的学生，我想用我的AI和RAG技能来解决真实的银行问题，比如智能客服或风控。)*\n\nThird, the **Emerging Talent** program is great. It will train me and help me grow fast.\n*(第三，Emerging Talent项目非常棒。它能培训我，帮助我快速成长。)*\n\nSo, I think HSBC is the best place for me to start my career. Thank you.",
     "editorState": {
       "type": "doc",
       "content": [
@@ -171,6 +171,127 @@
           "type": "paragraph",
           "attrs": {
             "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "I want to join HSBC for three main reasons."
+            },
+            {
+              "type": "hardBreak"
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "(我想加入汇丰有三个主要原因。)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "First, HSBC is a top global bank. It has a very big and strong business."
+            },
+            {
+              "type": "hardBreak"
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "(第一，汇丰是全球顶尖的银行。它有着非常庞大且强大的业务。)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Second, HSBC cares a lot about technology. You are doing digital transformation. As an AI student, I want to use my AI and RAG skills to solve real banking problems, like smart customer service or risk control."
+            },
+            {
+              "type": "hardBreak"
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "(第二，汇丰非常重视科技。你们正在进行数字化转型。作为一个AI专业的学生，我想用我的AI和RAG技能来解决真实的银行问题，比如智能客服或风控。)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Third, the "
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ],
+              "text": "Emerging Talent"
+            },
+            {
+              "type": "text",
+              "text": " program is great. It will train me and help me grow fast."
+            },
+            {
+              "type": "hardBreak"
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "(第三，Emerging Talent项目非常棒。它能培训我，帮助我快速成长。)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "So, I think HSBC is the best place for me to start my career. Thank you."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
           }
         },
         {
@@ -181,7 +302,7 @@
         }
       ]
     },
-    "contentPlain": "Good morning, interviewers. My name is Sun Xianhong. I am a Master&#39;s student at Shantou University. I will graduate in 2027. I am applying for the Engineering position in the Emerging Talent program. During my master&#39;s study, I did two internships. I mainly worked on large AI models. I built an AI Agent platform by myself. I also built a multi-modal RAG system for PCB. I can do both RAG Agent algorithms and full-stack development. I can build a project from zero to one. Also, I often join open-source projects. I have finished over 40 pull requests. At school, I am the class monitor. I got scholarships and published two papers. I also won the National Third Prize in the Taidy Cup competition.So I learn very fast. I really like HSBC&#39;s financial technology. I hope my AI skills can help your team. Thank you! 问题一：Why HSBC?",
+    "contentPlain": "Good morning, interviewers. My name is Sun Xianhong. I am a Master&#39;s student at Shantou University. I will graduate in 2027. I am applying for the Engineering position in the Emerging Talent program. During my master&#39;s study, I did two internships. I mainly worked on large AI models. I built an AI Agent platform by myself. I also built a multi-modal RAG system for PCB. I can do both RAG Agent algorithms and full-stack development. I can build a project from zero to one. Also, I often join open-source projects. I have finished over 40 pull requests. At school, I am the class monitor. I got scholarships and published two papers. I also won the National Third Prize in the Taidy Cup competition.So I learn very fast. I really like HSBC&#39;s financial technology. I hope my AI skills can help your team. Thank you! 问题一：Why HSBC? I want to join HSBC for three main reasons. (我想加入汇丰有三个主要原因。) First, HSBC is a top global bank. It has a very big and strong business. (第一，汇丰是全球顶尖的银行。它有着非常庞大且强大的业务。) Second, HSBC cares a lot about technology. You are doing digital transformation. As an AI student, I want to use my AI and RAG skills to solve real banking problems, like smart customer service or risk control. (第二，汇丰非常重视科技。你们正在进行数字化转型。作为一个AI专业的学生，我想用我的AI和RAG技能来解决真实的银行问题，比如智能客服或风控。) Third, the Emerging Talent program is great. It will train me and help me grow fast. (第三，Emerging Talent项目非常棒。它能培训我，帮助我快速成长。) So, I think HSBC is the best place for me to start my career. Thank you.",
     "tags": [],
     "subject": "",
     "sourceType": "manual",
@@ -190,8 +311,8 @@
     "status": "active",
     "properties": {},
     "createdAt": 1796794514434,
-    "updatedAt": 1796795154844,
-    "contentHash": "ccd3883d3a4803fe94c5e65fb284be88b82a1413651496301a271003ff9931a3"
+    "updatedAt": 1796795164826,
+    "contentHash": "f0d38cf20c5c56d8a0b5201151c671d3343160138489cc6f5b7078ee4920dd4f"
   },
   "notes": [],
   "cards": [],
@@ -202,6 +323,27 @@
       "title": "汇丰面试",
       "content": "**Good morning, interviewers.**  \n**My name is Sun Xianhong. I am a Master's student at Shantou University. I will graduate in 2027.**  \n**I am applying for the Engineering position in the Emerging Talent program.**\n\n**During my master's study, I did two internships. I mainly worked on large AI models.**  \n**I built an AI Agent platform by myself. I also built a multi-modal RAG system for PCB.**  \n**I can do both RAG Agent algorithms and full-stack development. I can build a project from zero to one.**\n\n**Also, I often join open-source projects. I have finished over 40 pull requests.**  \n**At school, I am the class monitor. I got scholarships and published two papers. So I learn very fast.**\n\n**I really like HSBC's financial technology. I hope my AI skills can help your team. Thank you!**",
       "createdAt": 1796794533647
+    },
+    {
+      "id": "2587445b-b5fd-4fbd-bb94-2c3cd9a94866",
+      "journalId": "e64b1eeb-19c2-472c-9fe4-0b8de50c7301",
+      "title": "汇丰面试",
+      "content": "**Good morning, interviewers.**  \n**My name is Sun Xianhong. I am a Master's student at Shantou University. I will graduate in 2027.**  \n**I am applying for the Engineering position in the Emerging Talent program.**\n\n**During my master's study, I did two internships. I mainly worked on large AI models.**  \n**I built an AI Agent platform by myself. I also built a multi-modal RAG system for PCB.**  \n**I can do both RAG Agent algorithms and full-stack development. I can build a project from zero to one.**\n\n**Also, I often join open-source projects. I have finished over 40 pull requests.**  \n**At school, I am the class monitor. I got scholarships and published two papers. I also won the National Third Prize in the Taidy Cup competition.So I learn very fast.**\n\n**I really like HSBC's financial technology. I hope my AI skills can help your team. Thank you!**\n\n### **问题一：Why HSBC?**\n\nI want to join HSBC for three main reasons.  \n*(我想加入汇丰有三个主要原因。)*\n\nFirst, HSBC is a top global bank. It has a very big and strong business.  \n*(第一，汇丰是全球顶尖的银行。它有着非常庞大且强大的业务。)*\n\nSecond, HSBC cares a lot about technology. You are doing digital transformation. As an AI student, I want to use my AI and RAG skills to solve real banking problems, like smart customer service or risk control.  \n*(第二，汇丰非常重视科技。你们正在进行数字化转型。作为一个AI专业的学生，我想用我的AI和RAG技能来解决真实的银行问题，比如智能客服或风控。)*\n\nThird, the **Emerging Talent** program is great. It will train me and help me grow fast.  \n*(第三，Emerging Talent项目非常棒。它能培训我，帮助我快速成长。)*\n\nSo, I think HSBC is the best place for me to start my career. Thank you.",
+      "createdAt": 1796795164868
+    },
+    {
+      "id": "46ebadee-65e0-4e25-8c9b-9b5e2c4d1ba4",
+      "journalId": "e64b1eeb-19c2-472c-9fe4-0b8de50c7301",
+      "title": "汇丰面试",
+      "content": "**Good morning, interviewers.**  \n**My name is Sun Xianhong. I am a Master's student at Shantou University. I will graduate in 2027.**  \n**I am applying for the Engineering position in the Emerging Talent program.**\n\n**During my master's study, I did two internships. I mainly worked on large AI models.**  \n**I built an AI Agent platform by myself. I also built a multi-modal RAG system for PCB.**  \n**I can do both RAG Agent algorithms and full-stack development. I can build a project from zero to one.**\n\n**Also, I often join open-source projects. I have finished over 40 pull requests.**  \n**At school, I am the class monitor. I got scholarships and published two papers. I also won the National Third Prize in the Taidy Cup competition.So I learn very fast.**\n\n**I really like HSBC's financial technology. I hope my AI skills can help your team. Thank you!**\n\n### **问题一：Why HSBC?**\n\nI want to join HSBC for three main reasons.  \n*(我想加入汇丰有三个主要原因。)*\n\nFirst, HSBC is a top global bank. It has a very big and strong business.  \n*(第一，汇丰是全球顶尖的银行。它有着非常庞大且强大的业务。)*\n\nSecond, HSBC cares a lot about technology. You are doing digital transformation. As an AI student, I want to use my AI and RAG skills to solve real banking problems, like smart customer service or risk control.  \n*(第二，汇丰非常重视科技。你们正在进行数字化转型。作为一个AI专业的学生，我想用我的AI和RAG技能来解决真实的银行问题，比如智能客服或风控。)*\n\nThird, the **Emerging Talent** program is great. It will train me and help me grow fast.  \n*(第三，Emerging Talent项目非常棒。它能培训我，帮助我快速成长。)*\n\nSo, I think HSBC is the best place for me to start my career. Thank you.\n\n### **问题二：What are your hobbies?**",
+      "createdAt": 1796795172888
+    },
+    {
+      "id": "b8036adc-817c-4955-8482-16c5b1116302",
+      "journalId": "e64b1eeb-19c2-472c-9fe4-0b8de50c7301",
+      "title": "汇丰面试",
+      "content": "**Good morning, interviewers.**  \n**My name is Sun Xianhong. I am a Master's student at Shantou University. I will graduate in 2027.**  \n**I am applying for the Engineering position in the Emerging Talent program.**\n\n**During my master's study, I did two internships. I mainly worked on large AI models.**  \n**I built an AI Agent platform by myself. I also built a multi-modal RAG system for PCB.**  \n**I can do both RAG Agent algorithms and full-stack development. I can build a project from zero to one.**\n\n**Also, I often join open-source projects. I have finished over 40 pull requests.**  \n**At school, I am the class monitor. I got scholarships and published two papers. I also won the National Third Prize in the Taidy Cup competition.So I learn very fast.**\n\n**I really like HSBC's financial technology. I hope my AI skills can help your team. Thank you!**\n\n### **问题一：Why HSBC?**\n\nI want to join HSBC for three main reasons.  \n*(我想加入汇丰有三个主要原因。)*\n\nFirst, HSBC is a top global bank. It has a very big and strong business.  \n*(第一，汇丰是全球顶尖的银行。它有着非常庞大且强大的业务。)*\n\nSecond, HSBC cares a lot about technology. You are doing digital transformation. As an AI student, I want to use my AI and RAG skills to solve real banking problems, like smart customer service or risk control.  \n*(第二，汇丰非常重视科技。你们正在进行数字化转型。作为一个AI专业的学生，我想用我的AI和RAG技能来解决真实的银行问题，比如智能客服或风控。)*\n\nThird, the **Emerging Talent** program is great. It will train me and help me grow fast.  \n*(第三，Emerging Talent项目非常棒。它能培训我，帮助我快速成长。)*\n\nSo, I think HSBC is the best place for me to start my career. Thank you.\n\n### **问题二：What are your hobbies?**\n\nMy hobbies are playing **volleyball** and **football**.  \n*(我的爱好是打排球和踢足球。)*\n\nI play them with my classmates every week. I like them because they are team sports.  \n*(我每周都和同学一起玩。我喜欢它们，因为它们是团队运动。)*\n\nWhen I play volleyball, I learn that communication is very important. We must talk and help each other to win the game.  \n*(打排球时，我学到了沟通非常重要。我们必须交流并互相帮助才能赢得比赛。)*\n\nWhen I play football, I learn how to deal with pressure. Even when our team is losing, we never give up and keep running.  \n*(踢足球时，我学会了如何应对压力。即使我们队落后，我们也从不放弃，一直奔跑。)*\n\nThese sports teach me **teamwork** and **persistence**. I think these are also very important for my future work.  \n*(这些运动教会了我团队合作和坚持。我认为这些对我未来的工作也非常重要。)*",
+      "createdAt": 1796795181162
     },
     {
       "id": "fae5a53b-9649-44e5-aac3-76ce8d0a6c1b",
